@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Report Analyzer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <h1 data-i18n="app_title">Report Analyzer</h1>
+    <div style="margin-left:auto;">
+      <label data-i18n="language">Language:</label>
+      <select id="langSelect">
+        <option value="en">English</option>
+        <option value="kn">ಕನ್ನಡ</option>
+      </select>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2 data-i18n="upload_report">Upload your report</h2>
+      <input type="file" id="reportFile" accept=".txt,.pdf">
+      <button id="analyzeBtn" data-i18n="analyze">Analyze Report</button>
+    </div>
+
+    <div class="card" id="resultCard" style="display:none;">
+      <h2 data-i18n="analysis_result">Analysis Result</h2>
+      <div id="resultText"></div>
+    </div>
+  </main>
+
+  <script src="translations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
